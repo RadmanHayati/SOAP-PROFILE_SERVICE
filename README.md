@@ -144,7 +144,7 @@ Error handling is centralized and standardized. Common HTTP error codes are mapp
 
 ### Summary
 
-This project illustrates a scalable and clean microservices architecture using modern tools and practices. The use of SOAP for service communication, Docker for environment consistency, and uniform error handling demonstrates a mature and maintainable system suitable for enterprise-level applications.
+This project demonstrates a scalable and clean microservices architecture utilizing modern tools and best practices. The use of SOAP for service communication, Docker for environment consistency, and uniform error handling demonstrates a mature and maintainable system suitable for enterprise-level applications.
 
 ---
 
